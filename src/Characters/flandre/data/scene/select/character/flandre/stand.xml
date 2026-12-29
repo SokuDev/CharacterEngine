@@ -11,15 +11,14 @@
 		<frame image="remilia007.bmp" index="7" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="72" yoffset="125" duration="6" rendergroup="1"/>
 	</animation>
 	<animation id="1" index="0" loop="0">
-		<frame image="remiliaB000.bmp" index="0" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="5" rendergroup="1"/>
-		<frame image="remiliaB001.bmp" index="1" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="5" rendergroup="1"/>
-		<frame image="remiliaB002.bmp" index="2" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="5" rendergroup="1"/>
-		<frame image="remiliaB003.bmp" index="3" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="5" rendergroup="1"/>
-		<frame image="remiliaB004.bmp" index="4" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="4" rendergroup="1"/>
+		<frame image="xtra038.bmp" index="0" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="2" rendergroup="1"/>
+		<frame image="xtra039.bmp" index="1" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="3" rendergroup="1"/>
+		<frame image="xtra040.bmp" index="2" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="4" rendergroup="1"/>
+		<frame image="xtra041.bmp" index="3" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="4" rendergroup="1"/>
+		<frame image="xtra042.bmp" index="4" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="4" rendergroup="1"/>
+		<frame image="xtra043.bmp" index="5" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="4" rendergroup="1"/>
 	</animation>
 	<animation id="2" index="0" loop="1">
-		<frame image="remiliaB005.bmp" index="0" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="4" rendergroup="1"/>
-		<frame image="remiliaB006.bmp" index="1" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="4" rendergroup="1"/>
-		<frame image="remiliaB007.bmp" index="2" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="128" texheight="128" xoffset="66" yoffset="114" duration="4" rendergroup="1"/>
+		<frame image="xtra044.bmp" index="0" unknown="0" xtexoffset="0" ytexoffset="0" texwidth="155" texheight="105" xoffset="89" yoffset="103" duration="4" rendergroup="1"/>
 	</animation>
 </animpattern>
